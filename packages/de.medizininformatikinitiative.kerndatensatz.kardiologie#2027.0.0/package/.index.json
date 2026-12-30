@@ -1,0 +1,415 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-kerndatensatzmodul-kardiologie.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-kerndatensatzmodul-kardiologie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ImplementationGuide/mii-kerndatensatzmodul-kardiologie",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-kardio-acribis-questionnaire-answer.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-kardio-acribis-questionnaire-answer",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-acribis-questionnaire-answer",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-kardio-atherosklerotisches-ereignis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-kardio-lebensmittelpunkt.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-kardio-lebensmittelpunkt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-kardio-modifizierte-rankin-skala",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala",
+    "version" : "2027.0.0",
+    "content" : "complete",
+    "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-modifizierte-rankin-skala"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-kardio-supplement-snomedct.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-kardio-supplement-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct",
+    "version" : "2027.0.0",
+    "supplements" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115",
+    "content" : "supplement"
+  },
+  {
+    "filename" : "Questionnaire-mii-qst-kardio-acribis-study-followup.json",
+    "resourceType" : "Questionnaire",
+    "id" : "mii-qst-kardio-acribis-study-followup",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/Questionnaire/mii-qst-kardio-acribis-study-followup",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-atherosklerotisches-erstereignis.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-atherosklerotisches-erstereignis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-atherosklerotisches-erstereignis",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-device.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-device",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-device",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Device",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-diagnose-prozedur-nein-unbekannt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-diagnose-prozedur-nein-unbekannt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose-prozedur-nein-unbekannt",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-diagnose.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-diagnose",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-ekg-annotation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-ekg-annotation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-annotation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-ekg-durchfuehrung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-ekg-durchfuehrung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-durchfuehrung",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-ekg-geraet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-ekg-geraet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Device",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-ekg-geraetedefinition.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-ekg-geraetedefinition",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraetedefinition",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "DeviceDefinition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-ekg-kanal.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-ekg-kanal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-kanal",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Device",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-ekg-referenz.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-ekg-referenz",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-referenz",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "DocumentReference",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-geraeteprogrammierung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-geraeteprogrammierung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-geraeteprogrammierung",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-kardiale-deviceimplantation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-kardiale-deviceimplantation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-kardiale-deviceimplantation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-klappenvitium.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-klappenvitium",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-klappenvitium",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-linksventrikulaere-ejektionsfraktion.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-linksventrikulaere-ejektionsfraktion",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-linksventrikulaere-ejektionsfraktion",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-nbg-schrittmachermodus.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-nbg-schrittmachermodus",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-nbg-schrittmachermodus",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "DeviceMetric",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-observation-rauchen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-observation-rauchen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-observation-rauchen",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-score-modifizierte-rankin-skala.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-score-modifizierte-rankin-skala",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-score-modifizierte-rankin-skala",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-kardio-score-nyha.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-kardio-score-nyha",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-score-nyha",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-allergene-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-allergene-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-allergene-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-atherosklerotisches-ereignis-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-atherosklerotisches-ereignis-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-atherosklerotisches-ereignis-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-ekg-kanaele-mdc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-ekg-kanaele-mdc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-kanaele-mdc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-ekg-prozedur-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-ekg-prozedur-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-prozedur-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-ethnie-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-ethnie-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ethnie-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-extended-condition-severity-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-extended-condition-severity-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-condition-severity-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-extended-mii-diagnosecodes-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-extended-mii-diagnosecodes-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-mii-diagnosecodes-snomed",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-geraeteprogrammierung-mdc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-geraeteprogrammierung-mdc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-geraetetyp-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-geraetetyp-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-geraetetyp-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-gewichtsveraenderung-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-gewichtsveraenderung-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-gewichtsveraenderung-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-kardiale-deviceimplantation-ops",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-ops",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-kardiale-deviceimplantation-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-kardiale-deviceimplantation-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-klappenvitium-alphaid.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-klappenvitium-alphaid",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-alphaid",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-klappenvitium-grad-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-klappenvitium-grad-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-grad-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-klappenvitium-icd.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-klappenvitium-icd",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-klappenvitium-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-klappenvitium-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-lebensmittelpunkt-m49.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-lebensmittelpunkt-m49",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-lebensmittelpunkt-m49",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-metriken-ekg-annotationen-mdc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-metriken-ekg-annotationen-mdc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-modifizierte-rankin-skala.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-modifizierte-rankin-skala",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-modifizierte-rankin-skala",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-nein-unbekannt.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-nein-unbekannt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-nein-unbekannt",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-nyha-klassen-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-nyha-klassen-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-nyha-klassen-snomedct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-kardio-objekte-geraete-mdc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-kardio-objekte-geraete-mdc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-objekte-geraete-mdc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "Parameters-mii-param-kardio-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-kardio-manifest"
+  }]
+}

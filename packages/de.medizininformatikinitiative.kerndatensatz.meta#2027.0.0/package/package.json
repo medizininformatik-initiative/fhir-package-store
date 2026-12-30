@@ -1,0 +1,29 @@
+{
+  "name" : "de.medizininformatikinitiative.kerndatensatz.meta",
+  "version" : "2027.0.0",
+  "tools-version" : 3,
+  "type" : "IG",
+  "date" : "20261214190601",
+  "license" : "CC-BY-4.0",
+  "canonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta",
+  "url" : "https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0",
+  "title" : "MII IG Meta",
+  "description" : "The Meta module contains foundational artifacts used by all other MII implementation guides. (built Mon, Dec 14, 2026 19:06+0000+00:00)",
+  "fhirVersions" : ["4.0.1"],
+  "dependencies" : {
+    "hl7.fhir.r4.core" : "4.0.1",
+    "hl7.fhir.uv.crmi" : "3.0.0-ballot",
+    "hl7.terminology.r4" : "7.5.0",
+    "hl7.fhir.uv.extensions.r4" : "5.4.1"
+  },
+  "author" : "NUM-DIZ",
+  "maintainers" : [{
+    "name" : "NUM-DIZ",
+    "url" : "https://www.netzwerk-universitaetsmedizin.de"
+  }],
+  "directories" : {
+    "lib" : "package",
+    "example" : "examples"
+  },
+  "jurisdiction" : "urn:iso:std:iso:3166#DE"
+}

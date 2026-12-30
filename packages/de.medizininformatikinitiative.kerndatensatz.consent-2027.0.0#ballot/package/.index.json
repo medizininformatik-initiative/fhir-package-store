@@ -1,0 +1,148 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-consent.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-consent",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/ImplementationGuide/mii-ig-consent",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cap-consent-server.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cap-consent-server",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/CapabilityStatement/mii-cap-consent-server",
+    "version" : "2027.0.0-ballot",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "CodeSystem-2.16.840.1.113883.3.1937.777.24.5.2--20210423105554.json",
+    "resourceType" : "CodeSystem",
+    "id" : "2.16.840.1.113883.3.1937.777.24.5.2--20210423105554",
+    "url" : "urn:oid:2.16.840.1.113883.3.1937.777.24.5.2",
+    "version" : "2027.0.0-ballot",
+    "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/ValueSet/mii-vs-consent-answer",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-2.16.840.1.113883.3.1937.777.24.5.3--20251211153003.json",
+    "resourceType" : "CodeSystem",
+    "id" : "2.16.840.1.113883.3.1937.777.24.5.3--20251211153003",
+    "url" : "urn:oid:2.16.840.1.113883.3.1937.777.24.5.3",
+    "version" : "2027.0.0-ballot",
+    "valueSet" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/ValueSet/mii-vs-consent-policy",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-consent-version-modules.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-consent-version-modules",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/CodeSystem/mii-cs-consent-version-modules",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-consent-policyuri.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-consent-policyuri",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/SearchParameter/mii-sp-consent-policyuri",
+    "version" : "2027.0.0-ballot",
+    "type" : "uri"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-consent-provisioncode.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-consent-provisioncode",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/SearchParameter/mii-sp-consent-provisioncode",
+    "version" : "2027.0.0-ballot",
+    "type" : "token"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-consent-provisioncodeperiod.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-consent-provisioncodeperiod",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/SearchParameter/mii-sp-consent-provisioncodeperiod",
+    "version" : "2027.0.0-ballot",
+    "type" : "composite"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-consent-provisioncodetype.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-consent-provisioncodetype",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/SearchParameter/mii-sp-consent-provisioncodetype",
+    "version" : "2027.0.0-ballot",
+    "type" : "composite"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-consent-provisionperiod.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-consent-provisionperiod",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/SearchParameter/mii-sp-consent-provisionperiod",
+    "version" : "2027.0.0-ballot",
+    "type" : "date"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-consent-provisiontype.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-consent-provisiontype",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/SearchParameter/mii-sp-consent-provisiontype",
+    "version" : "2027.0.0-ballot",
+    "type" : "token"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-consent-documentreference.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-consent-documentreference",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-documentreference",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "DocumentReference",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-consent-einwilligung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-consent-einwilligung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-einwilligung",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Consent",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-consent-provenance.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-consent-provenance",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/StructureDefinition/mii-pr-consent-provenance",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Provenance",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-consent-answer.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-consent-answer",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/ValueSet/mii-vs-consent-answer",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-consent-policy.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-consent-policy",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/ValueSet/mii-vs-consent-policy",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-consent-signaturetypes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-consent-signaturetypes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-consent/ValueSet/mii-vs-consent-signaturetypes",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "Parameters-mii-param-consent-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-consent-manifest"
+  }]
+}

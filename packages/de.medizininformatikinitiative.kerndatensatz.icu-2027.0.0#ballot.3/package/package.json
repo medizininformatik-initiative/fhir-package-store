@@ -1,0 +1,35 @@
+{
+  "name" : "de.medizininformatikinitiative.kerndatensatz.icu",
+  "version" : "2027.0.0-ballot.3",
+  "tools-version" : 3,
+  "type" : "IG",
+  "date" : "20260917115017",
+  "license" : "CC-BY-4.0",
+  "canonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu",
+  "url" : "https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/2027.0.0-ballot.3",
+  "title" : "MII IG ICU",
+  "description" : "FHIR profiles for representing intensive care unit data - PDMS data and high-resolution biosignal data - as part of the MII core data set. (built Thu, Sep 17, 2026 11:50+0000+00:00)",
+  "fhirVersions" : ["4.0.1"],
+  "dependencies" : {
+    "hl7.fhir.r4.core" : "4.0.1",
+    "de.basisprofil.r4" : "1.6.0",
+    "de.gematik.isik" : "6.0.0",
+    "de.medizininformatikinitiative.kerndatensatz.base" : "2027.0.0-ballot",
+    "de.medizininformatikinitiative.kerndatensatz.meta" : "2027.0.0-ballot",
+    "hl7.fhir.uv.xver-r5.r4" : "0.1.0",
+    "hl7.fhir.uv.crmi" : "2.0.0",
+    "hl7.terminology.r4" : "7.3.0",
+    "hl7.fhir.uv.extensions.r4" : "5.3.0",
+    "dvmd.kdl.r4" : "2026.0.0"
+  },
+  "author" : "Medizininformatik Initiative",
+  "maintainers" : [{
+    "name" : "Medizininformatik Initiative",
+    "url" : "https://www.medizininformatik-initiative.de/"
+  }],
+  "directories" : {
+    "lib" : "package",
+    "example" : "example"
+  },
+  "jurisdiction" : "urn:iso:std:iso:3166#DE"
+}

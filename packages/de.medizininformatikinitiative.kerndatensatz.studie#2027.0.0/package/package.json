@@ -1,0 +1,31 @@
+{
+  "name" : "de.medizininformatikinitiative.kerndatensatz.studie",
+  "version" : "2027.0.0",
+  "tools-version" : 3,
+  "type" : "IG",
+  "date" : "20261216143922",
+  "license" : "CC-BY-4.0",
+  "canonical" : "https://www.medizininformatik-initiative.de/fhir/modul-studie",
+  "url" : "https://medizininformatik-initiative.github.io/kerndatensatzmodul-studie/2027.0.0",
+  "title" : "MII Implementation Guide Medizinisches Forschungsvorhaben",
+  "description" : "Medizininformatik Initiative - Modul Medizinisches Forschungsvorhaben (built Wed, Dec 16, 2026 14:39+0000+00:00)",
+  "fhirVersions" : ["4.0.1"],
+  "dependencies" : {
+    "hl7.fhir.r4.core" : "4.0.1",
+    "de.medizininformatikinitiative.kerndatensatz.meta" : "2027.0.0",
+    "hl7.fhir.uv.xver-r5.r4" : "0.1.0",
+    "hl7.fhir.uv.crmi" : "3.0.0-ballot",
+    "hl7.terminology.r4" : "7.5.0",
+    "hl7.fhir.uv.extensions.r4" : "5.4.1"
+  },
+  "author" : "NUM-DIZ",
+  "maintainers" : [{
+    "name" : "NUM-DIZ",
+    "url" : "https://www.netzwerk-universitaetsmedizin.de"
+  }],
+  "directories" : {
+    "lib" : "package",
+    "example" : "examples"
+  },
+  "jurisdiction" : "urn:iso:std:iso:3166#DE"
+}

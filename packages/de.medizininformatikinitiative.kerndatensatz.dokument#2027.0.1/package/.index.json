@@ -1,0 +1,141 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-dokument.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-dokument",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ImplementationGuide/mii-ig-dokument",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-dokument-capabilitystatement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-dokument-capabilitystatement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/CapabilityStatement/mii-cps-dokument-capabilitystatement",
+    "version" : "2027.0.1",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-dokument-nlp-processing-status.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-dokument-nlp-processing-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/CodeSystem/mii-cs-dokument-nlp-processing-status",
+    "version" : "2027.0.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-meta-herkunftsprojekt.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-meta-herkunftsprojekt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/CodeSystem/mii-cs-meta-herkunftsprojekt",
+    "version" : "2027.0.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "ExampleScenario-NlpPipelineAmandaAlzheimer.json",
+    "resourceType" : "ExampleScenario",
+    "id" : "NlpPipelineAmandaAlzheimer",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ExampleScenario/NlpPipelineAmandaAlzheimer",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-dokument-nlp-processing-status.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-dokument-nlp-processing-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/StructureDefinition/mii-ex-dokument-nlp-processing-status",
+    "version" : "2027.0.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-dokument.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-dokument",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/StructureDefinition/mii-lm-dokument",
+    "version" : "2027.0.1",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/StructureDefinition/mii-lm-dokument",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-dokument-dokument.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-dokument-dokument",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/StructureDefinition/mii-pr-dokument-dokument",
+    "version" : "2027.0.1",
+    "kind" : "resource",
+    "type" : "DocumentReference",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-einrichtungsart.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-einrichtungsart",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-einrichtungsart",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-fachgebiet.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-fachgebiet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-fachgebiet",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-format-code.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-format-code",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-format-code",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-herkunftsprojekt.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-herkunftsprojekt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-herkunftsprojekt",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-nlp-processing-status.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-nlp-processing-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-nlp-processing-status",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-sct-dokument-kategorie.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-sct-dokument-kategorie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-sct-dokument-kategorie",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-dokument-sct-dokument-typ.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-dokument-sct-dokument-typ",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/ValueSet/mii-vs-dokument-sct-dokument-typ",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "CodeSystem-iso3166-2-fragment.json",
+    "resourceType" : "CodeSystem",
+    "id" : "iso3166-2-fragment",
+    "url" : "urn:iso:std:iso:3166:-2",
+    "version" : "2027.0.1",
+    "content" : "fragment"
+  },
+  {
+    "filename" : "CodeSystem-unsd-m49-fragment.json",
+    "resourceType" : "CodeSystem",
+    "id" : "unsd-m49-fragment",
+    "url" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+    "version" : "2027.0.1",
+    "content" : "fragment"
+  },
+  {
+    "filename" : "Parameters-mii-param-dokument-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-dokument-manifest"
+  }]
+}

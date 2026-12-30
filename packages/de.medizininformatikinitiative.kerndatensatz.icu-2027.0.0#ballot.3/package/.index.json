@@ -1,0 +1,1369 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-icu.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-icu",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ImplementationGuide/mii-ig-icu",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-icu-capabilitystatement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-icu-capabilitystatement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-icu/CapabilityStatement/metadata",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-device-property-type.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-device-property-type",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-device-property-type",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "token"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-devicemetric-source.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-devicemetric-source",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-devicemetric-source",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "reference"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-bodysite.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-bodysite",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-bodysite",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "token"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-component-interpretation.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-component-interpretation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-component-interpretation",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "token"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-component-referencerange.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-component-referencerange",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-component-referencerange",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "token"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-interpretation.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-interpretation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-interpretation",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "token"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-issued.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-issued",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-issued",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "date"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-referencerange-high.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-referencerange-high",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-referencerange-high",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "quantity"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-referencerange-low.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-referencerange-low",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-referencerange-low",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "quantity"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-observation-referencerange.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-observation-referencerange",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-referencerange",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "composite"
+  },
+  {
+    "filename" : "SearchParameter-mii-sp-icu-procedure-recorder.json",
+    "resourceType" : "SearchParameter",
+    "id" : "mii-sp-icu-procedure-recorder",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-procedure-recorder",
+    "version" : "2027.0.0-ballot.3",
+    "type" : "reference"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-intensivmedizin.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-intensivmedizin",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/LogicalModel/Intensivmedizin",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/LogicalModel/Intensivmedizin",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-blutverlust.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-blutverlust",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-blutverlust",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-drainage-generisch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-drainage-generisch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-magensonde.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-magensonde",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-magensonde",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-op-drainage.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-op-drainage",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-op-drainage",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-pankreasdrainage",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-pankreasdrainage",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-stuhlgang.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-stuhlgang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-stuhlgang",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-urin.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-urin",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-urin",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-wunddrainage.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-ausfuhr-wunddrainage",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-wunddrainage",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-muttermilch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-muttermilch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-muttermilch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-einfuhr-spendermilch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-einfuhr-spendermilch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-spendermilch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz-tagesbilanz-fluessigkeit",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-tagesbilanz-fluessigkeit",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-bilanz.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-bilanz",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-device.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-device",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-device",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Device",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "DeviceMetric",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "DeviceMetric",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-arterieller-druck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-arterieller-druck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-arterieller-druck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-blutflussindex-extrakorporaler-gasaustausch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-blutflussindex-extrakorporaler-gasaustausch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutflussindex-extrakorporaler-gasaustausch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-dauer-extrakorporaler-gasaustausch.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-dauer-extrakorporaler-gasaustausch",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-dauer-extrakorporaler-gasaustausch",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-dauer-haemodialysesitzung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-dauer-haemodialysesitzung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-gasfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-gasfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-gasfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-haemodialyse-blutfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-haemodialyse-blutfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-substituatfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-substituatfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-substituatfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-substituatvolumen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-substituatvolumen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-substituatvolumen",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-ect-venoeser-druck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-ect-venoeser-druck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-venoeser-druck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-extrakorporales-verfahren.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-extrakorporales-verfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-extrakorporales-verfahren",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-arterieller-blutdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-arterieller-blutdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-atemfrequenz.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-atemfrequenz",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-atemfrequenz",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-herzfrequenz.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-herzfrequenz",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-herzfrequenz",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-koerpergewicht.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-koerpergewicht",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerpergewicht",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-koerpergroesse.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-koerpergroesse",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerpergroesse",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-koerperlaenge.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-koerperlaenge",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerperlaenge",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-muv-kopfumfang.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-muv-kopfumfang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-kopfumfang",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-parameter-von-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-parameter-von-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-parameter-von-extrakorporalen-verfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-cam-icu.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-cam-icu",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-cam-icu",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-faces-pain-scale-revised.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-faces-pain-scale-revised",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-gcs.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-gcs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-gcs",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-icdsc.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-icdsc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-icdsc",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-numerische-ratingskala.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-numerische-ratingskala",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-numerische-ratingskala",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-rass.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-rass",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-rass",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-sofa.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-sofa",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-sofa",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-visuelle-analogskala.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-visuelle-analogskala",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-visuelle-analogskala",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-wong-baker-faces-schmerzskala.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-wong-baker-faces-schmerzskala",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-wong-baker-faces-schmerzskala",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score-zopa.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score-zopa",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-zopa",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-score.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-score",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-untersuchung-pupillenbefund.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-untersuchung-pupillenbefund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-untersuchung-pupillenform.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-untersuchung-pupillenform",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-untersuchung-pupillenform",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-untersuchung-pupillengroesse.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-untersuchung-pupillengroesse",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-untersuchung-pupillengroesse",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-untersuchung-pupillensymmetrie.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-untersuchung-pupillensymmetrie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-untersuchung-pupillensymmetrie",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-expiratorischem-gasfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-atemwegsdruck-bei-null-expiratorischem-gasfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-expiratorischem-gasfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-mittlerem-expiratorischem-gasfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-atemzugvolumen-einstellung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-atemzugvolumen-einstellung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemzugvolumen-einstellung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-atemzugvolumen-waehrend-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-atemzugvolumen-waehrend-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemzugvolumen-waehrend-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-beatmungsvolumen-min-maschineller-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-beatmungsvolumen-min-maschineller-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungsvolumen-pro-minute-maschineller-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-beatmungszeit-hohem-druck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-beatmungszeit-hohem-druck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungszeit-hohem-druck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-beatmungszeit-niedrigem-druck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungszeit-niedrigem-druck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-druckdifferenz-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-druckdifferenz-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-dynamische-kompliance",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-einstellung-einatmungszeit-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-einstellung-einatmungszeit-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-einstellung-einatmungszeit-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-endexpiratorischer-kohlendioxidpartialdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-endexpiratorischer-kohlendioxidpartialdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-endexpiratorischer-kohlendioxidpartialdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-exspiratorischer-gasfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-exspiratorischer-gasfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-exspiratorischer-gasfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-horowitz-in-arteriellem-blut.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-horowitz-in-arteriellem-blut",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-horowitz-in-arteriellem-blut",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-inspiratorische-sauerstofffraktion.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-inspiratorische-sauerstofffraktion",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-inspiratorische-sauerstofffraktion",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-inspiratorischer-gasfluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-inspiratorischer-gasfluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-inspiratorischer-gasfluss",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-maximaler-beatmungsdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-maximaler-beatmungsdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-maximaler-beatmungsdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-maximaler-inspiratorischer-beatmungsdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-maximaler-inspiratorischer-beatmungsdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-maximaler-inspiratorischer-beatmungsdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-mechanische-atemfrequenz-beatmet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-mechanische-atemfrequenz-beatmet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-mechanische-atemfrequenz-beatmet",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-mittlerer-beatmungsdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-mittlerer-beatmungsdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-mittlerer-beatmungsdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-mittlerer-inspiratorischer-beatmungsdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-mittlerer-inspiratorischer-beatmungsdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-mittlerer-inspiratorischer-beatmungsdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-plateau-beatmungsdruck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-plateau-beatmungsdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-plateau-beatmungsdruck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-positiv-endexpiratorischer-druck.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-positiv-endexpiratorischer-druck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-positiv-endexpiratorischer-druck",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-spontane-atemfrequenz-beatmet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-spontane-atemfrequenz-beatmet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontane-atemfrequenz-beatmet",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-spontanes-atemzugvolumen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontanes-atemzugvolumen",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontanes-mechanisches-atemzugvolumen-waehrend-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-unterstuetzungsdruck-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung",
+    "version" : "2027.0.0-ballot.3",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-body-site-observation-beatmung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-body-site-observation-beatmung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-beatmung",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-body-site-observation-blutdruck.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-body-site-observation-blutdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-blutdruck",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-body-site-observation-extrakorporale-verfahren.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-body-site-observation-extrakorporale-verfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-extrakorporale-verfahren",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-body-site-observation-monitoring-und-vitaldaten.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-body-site-observation-monitoring-und-vitaldaten",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-monitoring-und-vitaldaten",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-bodysite-observation-pupillenbefund.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-bodysite-observation-pupillenbefund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-pupillenbefund",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-cam-icu-result.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-cam-icu-result",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/cam-icu-result",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-category-observation-bilanzen-hl7.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-category-observation-bilanzen-hl7",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-observation-bilanzen-hl7",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-category-procedure-beatmung-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-category-procedure-beatmung-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-extrakorporale-verfahren.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-extrakorporale-verfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-extrakorporale-verfahren",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-monitoring-und-vitaldaten-iso11073.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-monitoring-und-vitaldaten-iso11073",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-monitoring-und-vitaldaten-iso11073",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-monitoring-und-vitaldaten-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-monitoring-und-vitaldaten-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-monitoring-und-vitaldaten-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-monitoring-und-vitaldaten-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-monitoring-und-vitaldaten-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-monitoring-und-vitaldaten-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-beatmung-iso11073.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-beatmung-iso11073",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-beatmung-iso11073",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-beatmung-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-beatmung-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-beatmung-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-beatmung-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-beatmung-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-beatmung-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-bilanzen-iso11073.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-bilanzen-iso11073",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-bilanzen-iso11073",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-bilanzen-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-bilanzen-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-bilanzen-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-bilanzen-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-bilanzen-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-bilanzen-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-extrakorporale-verfahren-iso11073.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-extrakorporale-verfahren-iso11073",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-extrakorporale-verfahren-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-extrakorporale-verfahren-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-extrakorporale-verfahren-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-extrakorporale-verfahren-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-pupillengroesse.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-pupillengroesse",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-pupillengroesse",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-pupillenlichtreaktion.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-pupillenlichtreaktion",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-pupillenlichtreaktion",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-observation-pupillensymmetrie.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-observation-pupillensymmetrie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-pupillensymmetrie",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-oservation-pupillenform-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-oservation-pupillenform-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-oservation-pupillenform-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-code-procedure-beatmung-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-code-procedure-beatmung-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-procedure-beatmung-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-component-gcs-eyes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-component-gcs-eyes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-component-gcs-eyes",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-component-gcs-motor.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-component-gcs-motor",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-component-gcs-motor",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-component-gcs-verbal.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-component-gcs-verbal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-component-gcs-verbal",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-delirium-interpretation.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-delirium-interpretation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/delirium-interpretation",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-devicemetric-extrakorporale-verfahren.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-devicemetric-extrakorporale-verfahren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-devicemetric-extrakorporale-verfahren",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-method-observation-blutdruck.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-method-observation-blutdruck",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-method-observation-blutdruck",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-present-absent.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-present-absent",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/present-absent",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-score-category.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-score-category",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-category",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-score-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-score-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-loinc",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-score-rass.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-score-rass",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-score-rass",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-score-snomed.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-score-snomed",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-snomed",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-percent-1.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-percent-1",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-ucum-beats-per-minute.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-icu-unit-equivalent-ucum-milliliter.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-icu-unit-equivalent-ucum-milliliter",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-milliliter",
+    "version" : "2027.0.0-ballot.3"
+  },
+  {
+    "filename" : "Parameters-mii-param-icu-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-icu-manifest"
+  }]
+}

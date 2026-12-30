@@ -1,0 +1,282 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-modul-patho.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-modul-patho",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ImplementationGuide/mii-ig-modul-patho",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-patho-capability-statement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-patho-capability-statement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/CapabilityStatement/mii-cps-patho-capability-statement",
+    "version" : "2027.0.0",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-patho-logical-model.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-patho-logical-model",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-lm-patho-logical-model",
+    "version" : "2027.0.0",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-lm-patho-logical-model",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-active-problems-list.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-active-problems-list",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-active-problems-list",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "List",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-additional-specified-grouper.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-additional-specified-grouper",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-additional-specified-grouper",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-attached-image.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-attached-image",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-attached-image",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Media",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-base-observation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-base-observation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-base-observation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-bundle.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-bundle",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-bundle",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Bundle",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-composition.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-composition",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Composition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-diagnostic-conclusion-grouper.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-diagnostic-conclusion-grouper",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-finding.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-finding",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-history-of-present-illness.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-history-of-present-illness",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-history-of-present-illness",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "List",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-intraoperative-grouper.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-intraoperative-grouper",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-intraoperative-grouper",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-macroscopic-grouper.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-macroscopic-grouper",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-microscopic-grouper.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-microscopic-grouper",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-problem-list-item.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-problem-list-item",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-problem-list-item",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-report.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-report",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "DiagnosticReport",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-section-grouper.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-section-grouper",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-section-grouper",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-service-request.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-service-request",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-service-request",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-patho-specimen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-patho-specimen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-specimen",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Specimen",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-all-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-all-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-all-loinc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-collection-method-snomed-ct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-collection-method-snomed-ct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-collection-method-snomed-ct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-composition-type-kdl.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-composition-type-kdl",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-kdl",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-composition-type-snomed-ct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-composition-type-snomed-ct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-composition-type-snomed-ct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-container-type-snomed-ct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-container-type-snomed-ct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-container-type-snomed-ct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-media-modality-snomed-ct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-media-modality-snomed-ct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-media-modality-snomed-ct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-problem-list-snomed-ct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-problem-list-snomed-ct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-problem-list-snomed-ct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-processing-procedure-snomed-ct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-processing-procedure-snomed-ct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-processing-procedure-snomed-ct",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-report-category-hl7.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-report-category-hl7",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-category-hl7",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-report-code-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-report-code-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-report-code-loinc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-section-types-loinc.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-section-types-loinc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-section-types-loinc",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-patho-service-request-code.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-patho-service-request-code",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/ValueSet/mii-vs-patho-service-request-code",
+    "version" : "2027.0.0"
+  }]
+}

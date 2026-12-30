@@ -1,0 +1,17 @@
+{
+  "package-id": "de.medizininformatikinitiative.kerndatensatz.biobank",
+  "version": "2027.0.0-ballot",
+  "path": "https://medizininformatik-initiative.github.io/kerndatensatzmodul-biobank/2027.0.0-ballot",
+  "mode": "milestone",
+  "status": "release",
+  "sequence": "2026",
+  "desc": "MII Core Data Set module Biobank, 2027.0.0-ballot (ballot), on the MII KDS module template.",
+  "first": true,
+  "title": "MII Implementation Guide Biobank",
+  "ci-build": "https://medizininformatik-initiative.github.io/kerndatensatzmodul-biobank/branches/dev/",
+  "category": "Research",
+  "introduction": "FHIR profiles for representing biospecimen data in biobanks - specimens, collections, cell lines and organoids - as part of the MII core data set.",
+  "registry-description": "MII Core Data Set extension module Biobank / biospecimen data (specimens, collections, cell lines, organoids).",
+  "registry-country": "de",
+  "registry-authority": "Medical Informatics Initiative (MII)"
+}

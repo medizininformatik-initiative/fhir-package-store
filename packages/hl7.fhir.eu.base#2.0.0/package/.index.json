@@ -1,0 +1,286 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-hl7.fhir.eu.base.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "hl7.fhir.eu.base",
+    "url" : "http://hl7.eu/fhir/base/ImplementationGuide/hl7.fhir.eu.base",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "StructureDefinition-Address-eu.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "Address-eu",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/Address-eu",
+    "version" : "2.0.0",
+    "kind" : "complex-type",
+    "type" : "Address",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-allergyIntolerance-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "allergyIntolerance-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/allergyIntolerance-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "AllergyIntolerance",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-bodyStructure-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "bodyStructure-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "BodyStructure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-composition-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "composition-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/composition-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Composition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-condition-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "condition-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/condition-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-diagnosticReport-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "diagnosticReport-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/diagnosticReport-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "DiagnosticReport",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-flag-patient-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "flag-patient-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/flag-patient-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Flag",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-immunization-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "immunization-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/immunization-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Immunization",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-location-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "location-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/location-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Location",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-medicalTestResult-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "medicalTestResult-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/medicalTestResult-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-medication-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "medication-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/medication-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Medication",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-medicationRequest-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "medicationRequest-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/medicationRequest-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "MedicationRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-medicationStatement-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "medicationStatement-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/medicationStatement-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "MedicationStatement",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-organization-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "organization-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Organization",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-organization-eu.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "organization-eu",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/organization-eu",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Organization",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-patient-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "patient-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Patient",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-patient-eu.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "patient-eu",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/patient-eu",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Patient",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-practitioner-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "practitioner-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Practitioner",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-practitioner-eu.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "practitioner-eu",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/practitioner-eu",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Practitioner",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-practitionerRole-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "practitionerRole-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "PractitionerRole",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-practitionerRole-eu.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "practitionerRole-eu",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/practitionerRole-eu",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "PractitionerRole",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-procedure-eu-core.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "procedure-eu-core",
+    "url" : "http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core",
+    "version" : "2.0.0",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-ehdsCategories-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "ehdsCategories-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/ehdsCategories-eu",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-lab-obsCode-eu-lab.json",
+    "resourceType" : "ValueSet",
+    "id" : "lab-obsCode-eu-lab",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/lab-obsCode-eu-lab",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-medicalTestResult-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "medicalTestResult-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/medicalTestResult-eu",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-medicationIntendedUse-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "medicationIntendedUse-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/medicationIntendedUse-eu",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-periodsOfLife-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "periodsOfLife-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/periodsOfLife-eu",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-siteLaterality-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "siteLaterality-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/siteLaterality-eu",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-siteQualifier-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "siteQualifier-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/siteQualifier-eu",
+    "version" : "2.0.0"
+  },
+  {
+    "filename" : "ValueSet-speciesType-eu.json",
+    "resourceType" : "ValueSet",
+    "id" : "speciesType-eu",
+    "url" : "http://hl7.eu/fhir/base/ValueSet/speciesType-eu",
+    "version" : "2.0.0"
+  }]
+}

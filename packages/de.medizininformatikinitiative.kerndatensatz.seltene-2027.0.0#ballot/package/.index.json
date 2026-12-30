@@ -1,0 +1,564 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-seltene.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-seltene",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ImplementationGuide/mii-ig-seltene",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-seltene-capabilitystatement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-seltene-capabilitystatement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CapabilityStatement/metadata",
+    "version" : "2027.0.0-ballot",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-seltene-empfehlung-status-begruendung.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-seltene-empfehlung-status-begruendung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-empfehlung-status-begruendung",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-seltene-hpo-change-status.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-seltene-hpo-change-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-hpo-change-status",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-seltene-icf-beurteilungsmerkmal.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-seltene-icf-beurteilungsmerkmal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-icf-beurteilungsmerkmal",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-seltene-narse-therapietyp.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-seltene-narse-therapietyp",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-narse-therapietyp",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-seltene-therapieempfehlung-strategie.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-seltene-therapieempfehlung-strategie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-strategie",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-seltene-therapieempfehlung-typ.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-seltene-therapieempfehlung-typ",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/CodeSystem/mii-cs-seltene-therapieempfehlung-typ",
+    "version" : "2027.0.0-ballot",
+    "content" : "complete"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-seltene-empfehlung-prioritaet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-seltene-empfehlung-prioritaet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-prioritaet",
+    "version" : "2027.0.0-ballot",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-seltene-empfehlung-publikation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-seltene-empfehlung-publikation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-empfehlung-publikation",
+    "version" : "2027.0.0-ballot",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-seltene-penetrance.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-seltene-penetrance",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-penetrance",
+    "version" : "2027.0.0-ballot",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-seltene-register.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-seltene-register",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-register",
+    "version" : "2027.0.0-ballot",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-seltene-von-se-betroffen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-seltene-von-se-betroffen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-ex-seltene-von-se-betroffen",
+    "version" : "2027.0.0-ballot",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-seltene.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-seltene",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/Seltene",
+    "version" : "2027.0.0-ballot",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/LogicalModel/Seltene",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-blutgruppe.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-blutgruppe",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-blutgruppe",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-bodymassindex.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-bodymassindex",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-bodymassindex",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-clinical-diagnosis.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-clinical-diagnosis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-diagnosis",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-clinical-impression.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-clinical-impression",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-clinical-impression",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "ClinicalImpression",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-consanguinity.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-consanguinity",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-consanguinity",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-familienanamnese.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-familienanamnese",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-familienanamnese",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "FamilyMemberHistory",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-geburtsgewicht.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-geburtsgewicht",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-geburtsgewicht",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-geburtslaenge.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-geburtslaenge",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-geburtslaenge",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-genetic-diagnosis.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-genetic-diagnosis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-genetic-diagnosis",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-gestationsalter.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-gestationsalter",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-gestationsalter",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-hpo-assessment.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-hpo-assessment",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hpo-assessment",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-hueftumfang.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-hueftumfang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-hueftumfang",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-icf-assessment.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-icf-assessment",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-icf-assessment",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-kopfumfang.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-kopfumfang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-kopfumfang",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-registerteilnahme.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-registerteilnahme",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-registerteilnahme",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "ResearchSubject",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-studieneinschluss-anfrage.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-studieneinschluss-anfrage",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-studieneinschluss-anfrage",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-symptom-condition.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-symptom-condition",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-symptom-condition",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-taillenumfang.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-taillenumfang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-taillenumfang",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-therapie-durchgefuehrt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-therapie-durchgefuehrt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapie-durchgefuehrt",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-therapieempfehlung-kombination.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-therapieempfehlung-kombination",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-kombination",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "RequestGroup",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-therapieempfehlung-nicht-medikamentoes.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-therapieempfehlung-nicht-medikamentoes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung-nicht-medikamentoes",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-therapieempfehlung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-therapieempfehlung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieempfehlung",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "MedicationRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-seltene-therapieplan.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-seltene-therapieplan",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/StructureDefinition/mii-pr-seltene-therapieplan",
+    "version" : "2027.0.0-ballot",
+    "kind" : "resource",
+    "type" : "CarePlan",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-blutgruppe.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-blutgruppe",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-blutgruppe",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-clinical-diagnosis-category.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-clinical-diagnosis-category",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-clinical-diagnosis-category",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-consanguinity.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-consanguinity",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-consanguinity",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-empfehlung-status-begruendung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-empfehlung-status-begruendung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-empfehlung-status-begruendung",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-genetic-basis.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-genetic-basis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-genetic-basis",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-hpo-age-of-onset.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-hpo-age-of-onset",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-age-of-onset",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-hpo-change-status.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-hpo-change-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-change-status",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-hpo-inheritance-pattern.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-hpo-inheritance-pattern",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-inheritance-pattern",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-hpo-phenotypic-observation-codes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-hpo-phenotypic-observation-codes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-phenotypic-observation-codes",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-hpo-presence-status.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-hpo-presence-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-presence-status",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-hpo-severity.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-hpo-severity",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-hpo-severity",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-icf-beurteilungsmerkmal.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-icf-beurteilungsmerkmal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-icf-beurteilungsmerkmal",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-icf.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-icf",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-icf",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-narse-therapietyp.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-narse-therapietyp",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-narse-therapietyp",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-acylcarnitine-dbs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-acylcarnitine-dbs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-acylcarnitine-dbs",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-aminoacid-dbs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-aminoacid-dbs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-aminoacid-dbs",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-dbs-all.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-dbs-all",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-dbs-all",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-enzyme-activity-dbs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-enzyme-activity-dbs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-enzyme-activity-dbs",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-hemoglobin-dbs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-hemoglobin-dbs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-hemoglobin-dbs",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-ratio-dbs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-ratio-dbs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-ratio-dbs",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-nbs-target-analyte.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-nbs-target-analyte",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-nbs-target-analyte",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-penetrance.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-penetrance",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-penetrance",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-symptom-change-status-combined.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-symptom-change-status-combined",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-symptom-change-status-combined",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-syndrome-category.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-syndrome-category",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-syndrome-category",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-medikamentoes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-therapieempfehlung-strategie-medikamentoes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-therapieempfehlung-strategie-medikamentoes",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-therapieempfehlung-strategie-nicht-medikamentoes",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-therapieempfehlung-strategie.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-therapieempfehlung-strategie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-therapieempfehlung-strategie",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-therapieempfehlung-typ.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-therapieempfehlung-typ",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-therapieempfehlung-typ",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-seltene-von-se-betroffen.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-seltene-von-se-betroffen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-seltene/ValueSet/mii-vs-seltene-von-se-betroffen",
+    "version" : "2027.0.0-ballot"
+  },
+  {
+    "filename" : "Parameters-mii-param-seltene-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-seltene-manifest"
+  }]
+}

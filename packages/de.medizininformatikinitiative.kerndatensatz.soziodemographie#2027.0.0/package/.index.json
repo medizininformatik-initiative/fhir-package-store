@@ -1,0 +1,353 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-soziodemographie.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-soziodemographie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ImplementationGuide/mii-ig-soziodemographie",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-ausbildung.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-ausbildung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-berufliche-stellung-lang.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-berufliche-stellung-lang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-berufliche-stellung-minimal.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-berufliche-stellung-minimal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-minimal",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-beschaeftigungsstatus-lang.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-beschaeftigungsstatus-lang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-beschaeftigungsstatus-minimal.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-beschaeftigungsstatus-minimal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-minimal",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-betreuungssituation.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-betreuungssituation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-betreuungssituation",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-erhebungsmethode.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-erhebungsmethode",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-merkzeichen.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-merkzeichen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-merkzeichen",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-monatliches-einkommen.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-monatliches-einkommen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-schulabschluss.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-schulabschluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-sdd-schwerbehindertenausweis.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-sdd-schwerbehindertenausweis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
+    "version" : "2027.0.0",
+    "content" : "complete"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-sdd.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-sdd",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-lm-sdd",
+    "version" : "2027.0.0",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/SoziodemographischeDaten",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-ausbildung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-ausbildung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-ausbildung",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-berufliche-stellung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-berufliche-stellung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-berufliche-stellung",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-beschaeftigungsstatus.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-beschaeftigungsstatus",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-beschaeftigungsstatus",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-betreuungssituation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-betreuungssituation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-datenerhebung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-datenerhebung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-datenerhebung",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-erweiterte-herkunft.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-erweiterte-herkunft",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-erweiterte-herkunft",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-geburtsland-mutter.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-geburtsland-mutter",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-mutter",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-geburtsland-vater.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-geburtsland-vater",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-geburtsland-vater",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-haushaltsgroesse.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-haushaltsgroesse",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-haushaltsgroesse",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-lebenssituation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-lebenssituation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-lebenssituation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-monatliches-einkommen.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-monatliches-einkommen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-partnerschaft.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-partnerschaft",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-schulabschluss.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-schulabschluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schulabschluss",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-schuljahre.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-schuljahre",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schuljahre",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-schwerbehindertenausweis.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-schwerbehindertenausweis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-soziooekonomische-faktoren.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-soziooekonomische-faktoren",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-soziooekonomische-faktoren",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-sdd-vertrauensperson.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-sdd-vertrauensperson",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-vertrauensperson",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-ausbildung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-ausbildung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-ausbildung",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-berufliche-stellung-lang.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-berufliche-stellung-lang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-berufliche-stellung-lang",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-berufliche-stellung-minimal.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-berufliche-stellung-minimal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-berufliche-stellung-minimal",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-beschaeftigungsstatus-lang.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-beschaeftigungsstatus-lang",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-beschaeftigungsstatus-lang",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-beschaeftigungsstatus-minimal.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-beschaeftigungsstatus-minimal",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-beschaeftigungsstatus-minimal",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-betreuungssituation.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-betreuungssituation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-betreuungssituation",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-erhebungsmethode.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-erhebungsmethode",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-erhebungsmethode",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-merkzeichen.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-merkzeichen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-merkzeichen",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-monatliches-einkommen.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-monatliches-einkommen",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-monatliches-einkommen",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-sdd-schulabschluss.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-sdd-schulabschluss",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/ValueSet/mii-vs-sdd-schulabschluss",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "Parameters-mii-param-soziodemographie-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-soziodemographie-manifest"
+  }]
+}

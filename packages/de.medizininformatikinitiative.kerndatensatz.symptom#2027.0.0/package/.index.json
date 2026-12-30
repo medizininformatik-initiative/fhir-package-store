@@ -1,0 +1,73 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-symptom.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-symptom",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom",
+    "version" : "2027.0.0"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-symptom-capabilitystatement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-symptom-capabilitystatement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata",
+    "version" : "2027.0.0",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-symptom.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-symptom",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom",
+    "version" : "2027.0.0",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-symptom-condition.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-symptom-condition",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-symptom-functional-assessment-collection.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-symptom-functional-assessment-collection",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-symptom-functional-assessment-observation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-symptom-functional-assessment-observation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-symptom-observation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-symptom-observation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation",
+    "version" : "2027.0.0",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "Parameters-mii-param-symptom-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-symptom-manifest"
+  }]
+}

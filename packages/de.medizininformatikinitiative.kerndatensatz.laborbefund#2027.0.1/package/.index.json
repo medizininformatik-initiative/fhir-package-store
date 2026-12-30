@@ -1,0 +1,146 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-labor.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-labor",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ImplementationGuide/mii-ig-labor",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-labor-capabilitystatement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-labor-capabilitystatement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/CapabilityStatement/metadata",
+    "version" : "2027.0.1",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-labor-interpretationsbeeinflussende-eigenschaft.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-labor-interpretationsbeeinflussende-eigenschaft",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft",
+    "version" : "2027.0.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-labor-quelle-klinisches-bezugsdatum.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-labor-quelle-klinisches-bezugsdatum",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum",
+    "version" : "2027.0.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-labor.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-labor",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/LogicalModel/Laborbefund",
+    "version" : "2027.0.1",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/LogicalModel/Laborbefund",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-labor-laboranforderung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-labor-laboranforderung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ServiceRequestLab",
+    "version" : "2027.0.1",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-labor-laborbefund.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-labor-laborbefund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/DiagnosticReportLab",
+    "version" : "2027.0.1",
+    "kind" : "resource",
+    "type" : "DiagnosticReport",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-labor-laboruntersuchung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-labor-laboruntersuchung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab",
+    "version" : "2027.0.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-identifier-type-codes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-identifier-type-codes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-identifier-type-codes",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-interpretation-eigenschaften-snomedct.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-interpretation-eigenschaften-snomedct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/mii-vs-labor-interpretation-eigenschaften-snomedct",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-interpretation.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-interpretation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Interpretation",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-laborbereich.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-laborbereich",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborbereich",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-laborergbenis-semiquantitativ.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-laborergbenis-semiquantitativ",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-semiquantitativ",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-laborergebnis-codiert.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-laborergebnis-codiert",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-codiert",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-laborergebnis-qualitativ.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-laborergebnis-qualitativ",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/Laborergebnis-qualitativ",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-order-codes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-order-codes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/ValueSetOrderCodes",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-labor-quelle-klinisches-bezugsdatum.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-labor-quelle-klinisches-bezugsdatum",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/ValueSet/QuelleKlinischesBezugsdatum",
+    "version" : "2027.0.1"
+  },
+  {
+    "filename" : "Parameters-mii-param-labor-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-labor-manifest"
+  }]
+}

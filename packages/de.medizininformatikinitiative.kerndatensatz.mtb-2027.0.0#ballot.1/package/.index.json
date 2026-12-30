@@ -1,0 +1,1222 @@
+{
+  "index-version" : 2,
+  "files" : [{
+    "filename" : "ImplementationGuide-mii-ig-mtb.json",
+    "resourceType" : "ImplementationGuide",
+    "id" : "mii-ig-mtb",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ImplementationGuide/mii-ig-mtb",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "CapabilityStatement-mii-cps-mtb-capabilitystatement.json",
+    "resourceType" : "CapabilityStatement",
+    "id" : "mii-cps-mtb-capabilitystatement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-mtb/CapabilityStatement/metadata",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "requirements"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-antrag-kostenuebernahme-antragsstadium.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-antrag-kostenuebernahme-antragsstadium",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antrag-kostenuebernahme-antragsstadium",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-antwort-kostenuebernahme-entscheidung.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-antwort-kostenuebernahme-entscheidung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-antwort-kostenuebernahme-entscheidung",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-auftrag-begruendung.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-auftrag-begruendung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-auftrag-begruendung",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-bestimmungsmethode-tumorzellgehalt.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-bestimmungsmethode-tumorzellgehalt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-bestimmungsmethode-tumorzellgehalt",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-dosisdichte.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-dosisdichte",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-dosisdichte",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad-zusatzverweis",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-empfehlung-evidenzgrad.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-empfehlung-evidenzgrad",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-evidenzgrad",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-empfehlung-status-begruendung.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-empfehlung-status-begruendung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-empfehlung-status-begruendung",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-follow-up-status.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-follow-up-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-follow-up-status",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-genomic-analysis-method-type.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-genomic-analysis-method-type",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-genomic-analysis-method-type",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-genomicanalysis-devicefunction.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-genomicanalysis-devicefunction",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-genomicanalysis-devicefunction",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-leitlinienbehandlung-status.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-leitlinienbehandlung-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-leitlinienbehandlung-status",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-molekulare-biomarker.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-molekulare-biomarker",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-molekulare-biomarker",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-msi-method-type.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-msi-method-type",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-msi-method-type",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-panel-capability.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-panel-capability",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-panel-capability",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-response-befund-beurteilung.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-response-befund-beurteilung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-response-befund-beurteilung",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-response-befund-beurteilungsmethode.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-response-befund-beurteilungsmethode",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-response-befund-beurteilungsmethode",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-therapiestatusgrund.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-therapiestatusgrund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-therapiestatusgrund",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "CodeSystem-mii-cs-mtb-zulassungsstatus.json",
+    "resourceType" : "CodeSystem",
+    "id" : "mii-cs-mtb-zulassungsstatus",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-zulassungsstatus",
+    "version" : "2027.0.0-ballot.1",
+    "content" : "complete"
+  },
+  {
+    "filename" : "ConceptMap-mii-cm-mtb-therapiestatusgrund-obds.json",
+    "resourceType" : "ConceptMap",
+    "id" : "mii-cm-mtb-therapiestatusgrund-obds",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-obds",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ConceptMap-mii-cm-mtb-therapiestatusgrund-sct.json",
+    "resourceType" : "ConceptMap",
+    "id" : "mii-cm-mtb-therapiestatusgrund-sct",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ConceptMap/mii-cm-mtb-therapiestatusgrund-sct",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-archer-lung-v2.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-archer-lung-v2",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-basic-ngs.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-basic-ngs",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-cgp.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-cgp",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-dhs-3501z.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-dhs-3501z",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-master.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-master",
+    "type" : "{",
+    "version" : "Stand 02-2026"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-mh600plus.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-mh600plus",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-ofa-plus.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-ofa-plus",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-ofa.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-ofa",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-tcm-ngs.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-tcm-ngs",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-tso-500.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-tso-500",
+    "type" : "{"
+  },
+  {
+    "filename" : "DeviceDefinition-mii-dd-mtb-panel-wgs.json",
+    "resourceType" : "DeviceDefinition",
+    "id" : "mii-dd-mtb-panel-wgs",
+    "type" : "{"
+  },
+  {
+    "filename" : "NamingSystem-mii-ns-mtb-nct.json",
+    "resourceType" : "NamingSystem",
+    "id" : "mii-ns-mtb-nct",
+    "kind" : "identifier"
+  },
+  {
+    "filename" : "NamingSystem-mii-ns-studie-drks.json",
+    "resourceType" : "NamingSystem",
+    "id" : "mii-ns-studie-drks",
+    "kind" : "identifier"
+  },
+  {
+    "filename" : "NamingSystem-mii-ns-studie-eudract.json",
+    "resourceType" : "NamingSystem",
+    "id" : "mii-ns-studie-eudract",
+    "kind" : "identifier"
+  },
+  {
+    "filename" : "StructureDefinition-dnpm-lm-care-plan.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "dnpm-lm-care-plan",
+    "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "logical",
+    "type" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-care-plan",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-dnpm-lm-ngs-report.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "dnpm-lm-ngs-report",
+    "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-ngs-report",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "logical",
+    "type" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-ngs-report",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-dnpm-lm-patient-record.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "dnpm-lm-patient-record",
+    "url" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "logical",
+    "type" : "https://dnpm-dip.net/fhir/StructureDefinition/dnpm-lm-patient-record",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-genomic-study-device.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "genomic-study-device",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/genomic-study-device",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Device",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-antrag-kostenuebernahme-antragsstadium.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-antrag-kostenuebernahme-antragsstadium",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antrag-kostenuebernahme-antragsstadium",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-antwort-kostenuebernahme-entscheidung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-antwort-kostenuebernahme-entscheidung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-antwort-kostenuebernahme-entscheidung",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-diagnose.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-diagnose",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-diagnose",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-empfehlung-evidenzgraduierung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-empfehlung-evidenzgraduierung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-evidenzgraduierung",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-empfehlung-prioritaet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-empfehlung-prioritaet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-prioritaet",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-empfehlung-publikation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-empfehlung-publikation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-empfehlung-publikation",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-genomic-study-analysis-qc.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-genomic-study-analysis-qc",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-genomic-study-analysis-qc",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-leitlinie-dokumentation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-leitlinie-dokumentation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinie-dokumentation",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-leitlinienbehandlung-status.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-leitlinienbehandlung-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-leitlinienbehandlung-status",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-ngs-bericht-genomic-study.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-ngs-bericht-genomic-study",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-ngs-bericht-genomic-study",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-ex-mtb-panel-gene-list.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-ex-mtb-panel-gene-list",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-ex-mtb-panel-gene-list",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-lm-mtb.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-lm-mtb",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-lm-mtb",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "logical",
+    "type" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-lm-mtb",
+    "derivation" : "specialization"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-antrag-kostenuebernahme.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-antrag-kostenuebernahme",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antrag-kostenuebernahme",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Claim",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-antwort-kostenuebernahme.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-antwort-kostenuebernahme",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-antwort-kostenuebernahme",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ClaimResponse",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-behandlungsepisode.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-behandlungsepisode",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-behandlungsepisode",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ClinicalImpression",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-biomarker-her2-status.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-biomarker-her2-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biomarker-her2-status",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-biopsie-auftrag.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-biopsie-auftrag",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-biopsie-auftrag",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-brcaness.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-brcaness",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-brcaness",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-consent-given.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-consent-given",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-consent-given",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-copy-number-variant.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-copy-number-variant",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-copy-number-variant",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-diagnose-primaertumor.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-diagnose-primaertumor",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnose-primaertumor",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Condition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-diagnostische-implikation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-diagnostische-implikation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-diagnostische-implikation",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-dna-fusion.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-dna-fusion",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-dna-fusion",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-einfache-variante.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-einfache-variante",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-einfache-variante",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-follow-up-clinicalimpression.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-follow-up-clinicalimpression",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-follow-up-clinicalimpression",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ClinicalImpression",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-genomic-study-analysis.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-genomic-study-analysis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study-analysis",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-genomic-study.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-genomic-study",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-genomic-study",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-histologie-evaluation-auftrag.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-histologie-evaluation-auftrag",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-histologie-evaluation-auftrag",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-hrd-score.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-hrd-score",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-hrd-score",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-humangenetische-beratung-auftrag.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-humangenetische-beratung-auftrag",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-humangenetische-beratung-auftrag",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-immunohistochemistry-her2.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-immunohistochemistry-her2",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-her2",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-immunohistochemistry-mmr.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-immunohistochemistry-mmr",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-mmr",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-immunohistochemistry-pdl1.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-immunohistochemistry-pdl1",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-pdl1",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-immunohistochemistry-phosphorylation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-immunohistochemistry-phosphorylation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry-phosphorylation",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-immunohistochemistry.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-immunohistochemistry",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-immunohistochemistry",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-insituhybridization-her2.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-insituhybridization-her2",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization-her2",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-insituhybridization.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-insituhybridization",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-insituhybridization",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-mikrosatelliteninstabilitaet.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-mikrosatelliteninstabilitaet",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mikrosatelliteninstabilitaet",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-molecular-pathology-report.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-molecular-pathology-report",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molecular-pathology-report",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "DiagnosticReport",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-molekularer-biomarker.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-molekularer-biomarker",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-molekularer-biomarker",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-msi.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-msi",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-msi",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-mutationslast.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-mutationslast",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-mutationslast",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-ngs-bericht.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-ngs-bericht",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ngs-bericht",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "DiagnosticReport",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-oncotree.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-oncotree",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-oncotree",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-panel-devicedefinition.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-panel-devicedefinition",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-panel-devicedefinition",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "DeviceDefinition",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-ploidie.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-ploidie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-ploidie",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-response-befund.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-response-befund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-response-befund",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-rna-fusion.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-rna-fusion",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-fusion",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-rna-seq.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-rna-seq",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-rna-seq",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-studie.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-studie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studie",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ResearchStudy",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-studieneinschluss-anfrage.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-studieneinschluss-anfrage",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-studieneinschluss-anfrage",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "ServiceRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-systemische-therapie.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-systemische-therapie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-therapie",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-systemische-vortherapie.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-systemische-vortherapie",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemische-vortherapie",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Procedure",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-systemtherapie-medication-statement.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-systemtherapie-medication-statement",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-systemtherapie-medication-statement",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "MedicationStatement",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-therapeutische-implikation.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-therapeutische-implikation",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapeutische-implikation",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-therapieempfehlung-kombination.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-therapieempfehlung-kombination",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung-kombination",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "RequestGroup",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-therapieempfehlung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-therapieempfehlung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieempfehlung",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "MedicationRequest",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-therapieplan.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-therapieplan",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-therapieplan",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "CarePlan",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-tumorausbreitung.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-tumorausbreitung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorausbreitung",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-tumorzellgehalt.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-tumorzellgehalt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-tumorzellgehalt",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "StructureDefinition-mii-pr-mtb-who-grad-tumor-zns.json",
+    "resourceType" : "StructureDefinition",
+    "id" : "mii-pr-mtb-who-grad-tumor-zns",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/StructureDefinition/mii-pr-mtb-who-grad-tumor-zns",
+    "version" : "2027.0.0-ballot.1",
+    "kind" : "resource",
+    "type" : "Observation",
+    "derivation" : "constraint"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-antrag-kostenuebernahme-antragsstadium.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-antrag-kostenuebernahme-antragsstadium",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antrag-kostenuebernahme-antragsstadium",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-antrag-kostenuebernahme.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-antrag-kostenuebernahme",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antrag-kostenuebernahme",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antwort-kostenuebernahme-ablehnungsgrund",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-antwort-kostenuebernahme-entscheidung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-antwort-kostenuebernahme-entscheidung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-antwort-kostenuebernahme-entscheidung",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-auftrag-begruendung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-auftrag-begruendung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-auftrag-begruendung",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-bestimmungsmethode-tumorzellgehalt.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-bestimmungsmethode-tumorzellgehalt",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-bestimmungsmethode-tumorzellgehalt",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-dosisdichte.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-dosisdichte",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-dosisdichte",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-evidenzgrad-zusatzverweis",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-empfehlung-evidenzgrad.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-empfehlung-evidenzgrad",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-evidenzgrad",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-empfehlung-status-begruendung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-empfehlung-status-begruendung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-empfehlung-status-begruendung",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-follow-up-grund-nicht-umsetzung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-follow-up-grund-nicht-umsetzung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-follow-up-status.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-follow-up-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-follow-up-status",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-genomic-analysis-method-type.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-genomic-analysis-method-type",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-genomic-analysis-method-type",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-immunohistochemistry-specific-codes.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-immunohistochemistry-specific-codes",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-immunohistochemistry-specific-codes",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-interpretation-high-low.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-interpretation-high-low",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-interpretation-high-low",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-ish-method.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-ish-method",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-ish-method",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-leitlinienbehandlung-status.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-leitlinienbehandlung-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-leitlinienbehandlung-status",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-mmr-expression.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-mmr-expression",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-mmr-expression",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-mmr-proficiency.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-mmr-proficiency",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-mmr-proficiency",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-molekulare-biomarker.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-molekulare-biomarker",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-molekulare-biomarker",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-msi-method-type.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-msi-method-type",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-msi-method-type",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-msi.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-msi",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-msi",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-oncotree.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-oncotree",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-oncotree",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-archer-lung-v2.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-archer-lung-v2",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-archer-lung-v2",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-basic-ngs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-basic-ngs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-basic-ngs",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-capability.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-capability",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-capability",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-cgp.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-cgp",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-cgp",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-dhs-3501z.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-dhs-3501z",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-dhs-3501z",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-ofa-plus.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-ofa-plus",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-ofa-plus",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-ofa.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-ofa",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-ofa",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-tcm-ngs.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-tcm-ngs",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tcm-ngs",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-tso-500-fusion.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-tso-500-fusion",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-fusion",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-panel-tso-500-snv.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-panel-tso-500-snv",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-panel-tso-500-snv",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-response-befund-beurteilung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-response-befund-beurteilung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-response-befund-beurteilung",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-response-befund-beurteilungsmethode.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-response-befund-beurteilungsmethode",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-response-befund-beurteilungsmethode",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-systemische-therapie-status.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-systemische-therapie-status",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-systemische-therapie-status",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-therapiestatusgrund.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-therapiestatusgrund",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-therapiestatusgrund",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-tumorausbreitung.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-tumorausbreitung",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-tumorausbreitung",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-who-grad-tumor-zns.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-who-grad-tumor-zns",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-who-grad-tumor-zns",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "ValueSet-mii-vs-mtb-zulassungsstatus.json",
+    "resourceType" : "ValueSet",
+    "id" : "mii-vs-mtb-zulassungsstatus",
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-zulassungsstatus",
+    "version" : "2027.0.0-ballot.1"
+  },
+  {
+    "filename" : "Parameters-mii-param-mtb-manifest.json",
+    "resourceType" : "Parameters",
+    "id" : "mii-param-mtb-manifest"
+  }]
+}

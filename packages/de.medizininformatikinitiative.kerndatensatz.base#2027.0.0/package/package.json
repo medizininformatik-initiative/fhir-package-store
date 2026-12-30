@@ -1,0 +1,36 @@
+{
+  "name" : "de.medizininformatikinitiative.kerndatensatz.base",
+  "version" : "2027.0.0",
+  "tools-version" : 3,
+  "type" : "IG",
+  "date" : "20261215154146",
+  "license" : "CC-BY-4.0",
+  "canonical" : "https://www.medizininformatik-initiative.de/fhir/modul-base",
+  "url" : "https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0",
+  "title" : "MII Implementation Guide Core Dataset Base",
+  "description" : "Implementation Guide for the Core Dataset Base Modules Person, Diagnosis, Procedure, and Treatment Case. Release notes: https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/changes.html (built Tue, Dec 15, 2026 15:41+0000+00:00)",
+  "fhirVersions" : ["4.0.1"],
+  "dependencies" : {
+    "hl7.fhir.r4.core" : "4.0.1",
+    "de.basisprofil.r4" : "1.6.0",
+    "de.medizininformatikinitiative.kerndatensatz.meta" : "2027.0.0",
+    "hl7.fhir.uv.xver-r5.r4" : "0.1.0",
+    "hl7.fhir.uv.crmi" : "3.0.0-ballot",
+    "hl7.terminology.r4" : "7.5.0",
+    "hl7.fhir.uv.extensions.r4" : "5.4.1",
+    "hl7.fhir.uv.ips" : "2.0.1",
+    "hl7.fhir.eu.laboratory" : "2.0.0",
+    "kbv.all.terminology.allergyintolerance" : "1.0.0",
+    "bfarm.terminologien.icdo3" : "2019.0.0"
+  },
+  "author" : "Medical Informatics Initiative (MII)",
+  "maintainers" : [{
+    "name" : "Medical Informatics Initiative (MII)",
+    "url" : "https://www.medizininformatik-initiative.de/en"
+  }],
+  "directories" : {
+    "lib" : "package",
+    "example" : "examples"
+  },
+  "jurisdiction" : "urn:iso:std:iso:3166#DE"
+}
